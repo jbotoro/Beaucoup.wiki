@@ -4,17 +4,17 @@
       5: {
         id: 5,
         name: "Jordan Black",
-        email:  "jblackthrowaway@yahoo.com",
+        email:  "jblackthrowaway@yahoo.com"
       },
       6: {
         id: 6,
         name: "Todoroki",
-        email:  "halfhothalfcold@hotmail.com",
+        email:  "halfhothalfcold@hotmail.com"
       },
       7: {
         id: 7,
         name: "Saitama",
-        email: "heroforfun@nasa.org,
+        email: "heroforfun@nasa.org
      }
     },
     movies: {
@@ -35,8 +35,8 @@
         year: 2015,
         rating: 10,
         description: "Saitama saves the world",
-        video_url: "www.animé.com/OnePunchMan"
-        season_ids: [1,2]
+        video_url: "www.animé.com/OnePunchMan",
+        season_ids: [1,2],
         category_ids: [3,4,5]
       },
     },
@@ -55,7 +55,7 @@
         description: "Saitama dreams of a challenge",
         video_url: "www.animé.com/OnePunchMan/season1/episode1",
         season_id: 1,
-        show_id: 12,
+        show_id: 12
       }
     },
  categories: {
@@ -63,7 +63,7 @@
         id: 2
         name: "Action",
         show_ids: [12],
-        movie_ids: [1],
+        movie_ids: [1]
      }
    }
   ui: {
