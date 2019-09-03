@@ -79,6 +79,8 @@ Welcome to the Anime wiki!
 |video_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+
+
 -again not sure about which to index if any.
 
 
