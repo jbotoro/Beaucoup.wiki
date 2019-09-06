@@ -2,12 +2,13 @@
     - App
       - Header/Navbar
       - Main content
-      - Footer
+      - Footer  
 
 
-  +login
-    - "/login", SessionForm component
-  +signup
+
+### login
+    - "/login" SessionForm component
+### signup
     - "/signup", SessionForm component
-  +videos
+### videos
     -"/videos", Video Index component
