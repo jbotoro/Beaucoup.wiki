@@ -1,4 +1,6 @@
 Welcome to the Anime wiki!
 
-[Schema](https://github.com/jbotoro/Anime/wiki/Schema)
-[MVP List](https://github.com/jbotoro/Anime/wiki/MVPList)
+1. [Schema](https://github.com/jbotoro/Anime/wiki/Schema) . 
+2. [MVP List](https://github.com/jbotoro/Anime/wiki/MVP-List) . 
+3. [Sample State](https://github.com/jbotoro/Anime/wiki/Sample-State) . 
+
