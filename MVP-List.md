@@ -1,6 +1,6 @@
 ## 1. New account creation, login, and guest/demo login (User auth) (~ 1-2 days)(Sept 10/11)
       -  Can create users
-      - Can login/logout users
+      -  Can login/logout users
       -  Guest/demo account to show off functionality of site
       -  Certain features require user to be logged in
 ## 2. A production README
