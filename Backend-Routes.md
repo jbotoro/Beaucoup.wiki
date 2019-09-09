@@ -1,5 +1,5 @@
 ### `Users`
-- `CREATE /api/users` - create new user
+- `POST /api/users` - create new user
 ### `Session`
 - `POST /api/session` - sign in
 - `DESTROY /api/session` - sign out
