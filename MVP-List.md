@@ -1,10 +1,10 @@
-### 1. New account creation, login, and guest/demo login (User auth) (~ 1-2 days)(Sept 10/11)
+### 1. Hosting on Heroku (1 day) (Sept 9/10)
+### 2. A production README
+### 3. New account creation, login, and guest/demo login (User auth) (~ 1-2 days)(Sept 10/11)
 -  Can create users
 -  Can login/logout users
 -  Guest/demo account to show off functionality of site
 -  Certain features require user to be logged in
-### 2. A production README
-### 3. Hosting on Heroku (1 day) (Sept 9/10)
 ### 4. Video Player (1-2 days) (Sept 12/13)
 * Users can watch movies using player
 * Movies/Shows can be minimized and continue playing while user browses
