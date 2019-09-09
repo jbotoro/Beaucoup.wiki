@@ -76,6 +76,7 @@ Welcome to the Anime wiki!
 |`name`|string|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+- index on `name` 
 
 ## `my_stuff`
 |column name|data type| details|
