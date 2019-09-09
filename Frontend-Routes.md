@@ -7,8 +7,11 @@
 
 
 ### login
-- `/login`, SessionForm component
+- `/login`
+  - SessionForm component
 ### signup
-- `/signup`, SessionForm component
+- `/signup`
+  - SessionForm component
 ### videos
-- `/videos`, Video Index component
+- `/videos` 
+  - Video Index component
