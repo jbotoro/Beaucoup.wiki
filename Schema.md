@@ -19,37 +19,37 @@ Welcome to the Anime wiki!
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|title|string|not null|
+|title|string|not null, indexed|
 |year|integer|not null|
 |rating|integer|not null|
 |description|text|not null|
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- not sure which to index if any??
+
 
 ## shows
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|title|string|not null|
+|title|string|not null, indexed|
 |year|integer|not null|
 |rating|integer|not null|
 |description|text|not null|
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- not sure which to index if any??
+
 
 ## seasons
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|season_number|integer|not null|
-|show_id|int|not null|
+|season_number|integer|not null, indexed|
+|show_id|int|not null, foreign key, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- not sure which to index if any??
+
 
 ## episodes
 |column name|data type| details|
@@ -67,7 +67,7 @@ Welcome to the Anime wiki!
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|name|string|not null|
+|name|string|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -75,13 +75,11 @@ Welcome to the Anime wiki!
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null|
-|video_id|integer|not null|
+|user_id|integer|not null, foreign key, indexed, unique|
+|video_id|integer|not null, foreign key, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-
--again not sure about which to index if any.
 
 
 
