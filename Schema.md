@@ -41,7 +41,7 @@ Welcome to the Anime wiki!
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
--index on title, unique: true
+- index on title, unique: true
 
 
 ## `seasons`
@@ -84,9 +84,9 @@ Welcome to the Anime wiki!
 |movies_id|integer|not null, foreign key, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
--index on user_id, foreign key, unique: true
--index on shows_id, foreign key, unique: true
--index on movies_id, foreign key, unique: true
+- index on user_id, foreign key, unique: true
+- index on shows_id, foreign key, unique: true
+- index on movies_id, foreign key, unique: true
 
 
 
