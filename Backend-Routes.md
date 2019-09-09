@@ -1,18 +1,17 @@
-
-  + Users
-    - create "/api/users"
-  + Session
-    - post "/api/session"
-    - destroy "/api/session"
-  + Movies
-    - get "/api/movies"
-    - get "/api/movies/movieId"
-  + Shows
-    - get "/api/shows"
-    - get "/api/shows/showId"
-  + Seasons
-    - get "/api/shows/showId/seasons"
-    - get "/api/shows/showId/seasonId"
-  + Episodes
-    - get "/api/shows/showId/seasonId/episodes"
-    - get "/api/shows/showId/seasonId/episodeId"
+### `Users`
+- `CREATE /api/users`
+### `Session`
+- `POST /api/session`
+- `DESTROY /api/session`
+### `Movies`
+- `GET /api/movies"`
+- `GET /api/movies/movieId`
+### `Shows`
+- `GET /api/shows`
+- `GET /api/shows/showId`
+### `Seasons`
+- `GET /api/shows/showId/seasons`
+- `GET /api/shows/showId/seasonId`
+### `Episodes`
+- `GET /api/shows/showId/seasonId/episodes`
+- `GET /api/shows/showId/seasonId/episodeId`
