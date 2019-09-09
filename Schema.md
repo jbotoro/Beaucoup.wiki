@@ -26,29 +26,33 @@ Welcome to the Anime wiki!
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- index on username, unique: true
+
 
 
 ## `shows`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|title|string|not null, indexed|
+|title|string|not null, indexed, unique|
 |year|integer|not null|
 |rating|integer|not null|
 |description|text|not null|
 |video_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+-index on title, unique: true
 
 
 ## `seasons`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
-|season_number|integer|not null, indexed|
+|season_number|integer|not null|
 |show_id|int|not null, foreign key, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+- index on show_id, foreign key, unique: true
 
 
 ## `episodes`
@@ -58,10 +62,10 @@ Welcome to the Anime wiki!
 |title|string|not null|
 |episode_number|int|not null|
 |description|text|not null|
-|season_id|int|not null|
+|season_id|int|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-- not sure which to index if any??
+- index on season_id
 
 ## `categories`
 |column name|data type| details|
@@ -76,9 +80,13 @@ Welcome to the Anime wiki!
 |-|-|-|
 |id|integer|not null, primary key|
 |user_id|integer|not null, foreign key, indexed, unique|
-|video_id|integer|not null, foreign key, indexed, unique|
+|shows_id|integer|not null, foreign key, indexed, unique|
+|movies_id|integer|not null, foreign key, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+-index on user_id, foreign key, unique: true
+-index on shows_id, foreign key, unique: true
+-index on movies_id, foreign key, unique: true
 
 
 
