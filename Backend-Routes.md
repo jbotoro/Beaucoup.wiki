@@ -15,3 +15,5 @@
 ### `Episodes`
 - `GET /api/shows/show_id/season_id/episodes` - return all episodes of given season of given show
 - `GET /api/shows/show_id/season_id/episode_id` - return specific episode from given season of given show
+### `my_Stuff`
+- 'GET /api/myStuff' - return users myStuff content
