@@ -5,13 +5,15 @@
       - `Footer`  
 
 
-
+### 
+- `/`
+  - Splash
 ### login
 - `/login`
-  - SessionForm component
+  - SessionForm Component
 ### signup
 - `/signup`
-  - SessionForm component
+  - SessionForm Component
 ### videos
 - `/videos` 
-  - Video Index component
+  - VideoIndex Component
