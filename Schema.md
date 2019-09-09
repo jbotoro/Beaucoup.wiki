@@ -10,23 +10,23 @@ Welcome to the Anime wiki!
 |`session_token`|string|not null, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on username, unique: true
-- index on email, unique: true
-- index on session_token, unique: true
+- index on `username, unique: true`
+- index on `email, unique: true`
+- index on `session_token, unique: true`
 
 
 ## `movies`
 |column name|data type| details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`title`|string|not null, indexed|
+|`title`|string|not null, indexed, unique|
 |`year`|integer|not null|
 |`rating`|integer|not null|
 |`description`|text|not null|
 |`video_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on username, unique: true
+- index on `title, unique: true`
 
 
 
@@ -41,7 +41,7 @@ Welcome to the Anime wiki!
 |`video_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on title, unique: true
+- index on `title, unique: true`
 
 
 ## `seasons`
@@ -52,7 +52,8 @@ Welcome to the Anime wiki!
 |`show_id`|int|not null, foreign key, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on show_id, foreign key, unique: true
+- index on `show_id`, foreign key, `unique: true`
+- `show_id` references shows
 
 
 ## `episodes`
@@ -65,7 +66,8 @@ Welcome to the Anime wiki!
 |`season_id`|int|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on season_id
+- index on `season_id`
+- `season_id` references seasons
 
 ## `categories`
 |column name|data type| details|
@@ -84,9 +86,13 @@ Welcome to the Anime wiki!
 |`movies_id`|integer|not null, foreign key, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on user_id, foreign key, unique: true
-- index on shows_id, foreign key, unique: true
-- index on movies_id, foreign key, unique: true
+- index on `user_id`, foreign key, `unique: true`
+- index on `shows_id`, foreign key, `unique: true`
+- index on `movies_id`, foreign key, `unique: true`
+- `user_id` references users
+- `show_id` references shows
+- `movie_id` references movies
+
 
 
 
