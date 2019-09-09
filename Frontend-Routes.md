@@ -11,4 +11,4 @@
 ### signup
 - `/signup`, SessionForm component
 ### videos
--`/videos`, Video Index component
+- `/videos`, Video Index component
