@@ -15,7 +15,7 @@ Welcome to the Anime wiki!
 - index on session_token, unique: true
 
 
-## movies
+## `movies`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
@@ -28,7 +28,7 @@ Welcome to the Anime wiki!
 |updated_at|datetime|not null|
 
 
-## shows
+## `shows`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
@@ -41,7 +41,7 @@ Welcome to the Anime wiki!
 |updated_at|datetime|not null|
 
 
-## seasons
+## `seasons`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
@@ -51,7 +51,7 @@ Welcome to the Anime wiki!
 |updated_at|datetime|not null|
 
 
-## episodes
+## `episodes`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
@@ -63,7 +63,7 @@ Welcome to the Anime wiki!
 |updated_at|datetime|not null|
 - not sure which to index if any??
 
-## categories
+## `categories`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
@@ -71,7 +71,7 @@ Welcome to the Anime wiki!
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## myStuff
+## `my_stuff`
 |column name|data type| details|
 |-|-|-|
 |id|integer|not null, primary key|
