@@ -6,14 +6,14 @@
 ## 2. A production README
 ## 3. Hosting on Heroku (1 day) (Sept 9/10)
 ## 4. Video Player (1-2 days) (Sept 12/13)
-* users can watch movies using player
-* movies/shows can be minimized and continue playing while user browses
+* Users can watch movies using player
+* Movies/Shows can be minimized and continue playing while user browses
 ## 5. Display videos (lists) (2 days)(Sept 14/15)
-* users are shown lists of movies/shows which they can scroll through.
-* after clicking on a movie/show icon selected movie/show starts playing
-* clicking on icon in a list enlarges icon, and provides further details and/or trailer for given selection
+* Users are shown lists of movies/shows which they can scroll through.
+* After clicking on a movie/show icon selected movie/show starts playing
+* Clicking on icon in a list enlarges icon, and provides further details and/or trailer for given selection
 ## 6. Search for videos ( by name, category) (2-3 days)(Sept 16-19)
-* users can search for any content using the search bar
-* search can be by name(of movie, show, season, or episode) or by category
+* Users can search for any content using the search bar
+* Search can be by name(of movie, show, season, or episode) or by category
 ## 7. User specific "myStuff"(2 days)(Sept 21)
-* user can add any show or movie to their list of movies/shows being tracked
+* User can add any show or movie to their list of movies/shows being tracked
