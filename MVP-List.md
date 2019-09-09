@@ -12,8 +12,8 @@
 * Users are shown lists of movies/shows which they can scroll through.
 * After clicking on a movie/show icon selected movie/show starts playing
 * Clicking on icon in a list enlarges icon, and provides further details and/or trailer for given selection
-## 6. Search for videos ( by name, category) (2-3 days)(Sept 16-19)
+## 6. User specific "myStuff"(2 days)(Sept 21)
+* User can add any show or movie to their list of movies/shows being tracked
+## 7. Search for videos ( by name, category) (2-3 days)(Sept 16-19)
 * Users can search for any content using the search bar
 * Search can be by name(of movie, show, season, or episode) or by category
-## 7. User specific "myStuff"(2 days)(Sept 21)
-* User can add any show or movie to their list of movies/shows being tracked
