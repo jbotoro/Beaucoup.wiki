@@ -21,7 +21,7 @@
   - ShowsShow Component - shows description, year, etc for given show
 - `/videos/movies/:movie_id` 
   - MoviesShow Component - shows description, year, etc for given movie
-- `/videos/shows/season_id/episode_id` 
+- `/videos/shows/:episode_id` 
   - Episodes Show Component - shows description, year, etc for given episode
 - `/videos/watch/:video_url` 
   - MediaPlayer Component - plays a given show or movie for user
