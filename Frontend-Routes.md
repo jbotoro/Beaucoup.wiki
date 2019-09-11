@@ -8,10 +8,9 @@
 ### Main Content
 - `/`
   - Splash
-- `/login`
-  - SessionForm Component
-- `/signup`
-  - SessionForm Component
+- `/welcome`
+  - welcome page if not logged in
+  - NavBar component that has login/ signup that opens Modal for SignUp or Login Component
 - `/videos` 
   - VideoIndex Component
 - `/users/:user_id` 
