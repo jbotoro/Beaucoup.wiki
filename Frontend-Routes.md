@@ -13,9 +13,8 @@
   - NavBar component that has login/ signup that opens Modal for SignUp or Login Component
 - `/videos` 
   - VideoIndex Component
-- `/users/:user_id` 
+- `/my-stuff` 
   - myStuff
-  - UserProfile component
 - `/videos/shows/:show_id` 
   - ShowsShow Component - shows description, year, etc for given show
 - `/videos/movies/:movie_id` 
