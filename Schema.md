@@ -33,6 +33,7 @@ Welcome to the Anime wiki!
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`title`|string|not null, indexed, unique|
+|`seasons`|integer|not null|
 |`year`|integer|not null|
 |`rating`|integer|not null|
 |`description`|text|not null|
@@ -61,11 +62,11 @@ Welcome to the Anime wiki!
 |`title`|string|not null|
 |`episode_number`|int|not null|
 |`description`|text|not null|
-|`season_id`|int|not null, indexed|
+|`show_id`|int|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
-- index on `season_id`
-- `season_id` references seasons
+- index on `show_id`
+- `show_id` references shows
 
 ## `categories`
 |column name|data type| details|
