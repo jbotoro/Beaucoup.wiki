@@ -25,7 +25,7 @@
         year: 1988,
         rating: 8,
         description: "Neotokyo",
-        video_url: "www.animé.com/Akira"
+        video_url: "www.beaucoup.com/Akira"
         category_ids: [1]
       },
     },
@@ -36,7 +36,7 @@
         year: 2015,
         rating: 10,
         description: "Saitama saves the world",
-        video_url: "www.animé.com/OnePunchMan",
+        video_url: "www.beaucoup.com/OnePunchMan",
         season_ids: [1,2],
         category_ids: [3,4,5]
       },
@@ -54,7 +54,7 @@
         title: "The Strongest Man",
         number: 1,
         description: "Saitama dreams of a challenge",
-        video_url: "www.animé.com/OnePunchMan/season1/episode1",
+        video_url: "www.beaucoup.com/OnePunchMan/season1/episode1",
         season_id: 1,
         show_id: 12
       }
@@ -71,7 +71,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
   },
   session: { currentUserId: 3 }
 }
