@@ -42,19 +42,6 @@ Welcome to the Anime wiki!
 |`updated_at`|datetime|not null|
 - index on `title, unique: true`
 
-
-## `seasons`
-|column name|data type| details|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`season_number`|integer|not null|
-|`show_id`|int|not null, foreign key, indexed, unique|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-- index on `show_id`, foreign key, `unique: true`
-- `show_id` references shows
-
-
 ## `episodes`
 |column name|data type| details|
 |-|-|-|
