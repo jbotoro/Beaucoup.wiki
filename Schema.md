@@ -51,7 +51,7 @@ Welcome to the Anime wiki!
 |`title`|string|not null|
 |`episode_number`|int|not null|
 |`description`|text|not null|
-|`show_id`|int|not null, indexed|
+|`show_id`|integer|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - index on `show_id`
