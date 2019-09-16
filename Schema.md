@@ -22,6 +22,7 @@ Welcome to the Anime wiki!
 |`rating`|integer|not null|
 |`description`|text|not null|
 |`video_url`|string|not null|
+|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - index on `title, unique: true`
@@ -38,6 +39,7 @@ Welcome to the Anime wiki!
 |`rating`|integer|not null|
 |`description`|text|not null|
 |`video_url`|string|not null|
+|`image_url`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 - index on `title, unique: true`
