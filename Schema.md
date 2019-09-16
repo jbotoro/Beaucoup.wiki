@@ -49,7 +49,7 @@ Welcome to the Anime wiki!
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
-|`episode_number`|int|not null|
+|`episode_number`|integer|not null|
 |`description`|text|not null|
 |`show_id`|integer|not null, indexed|
 |`created_at`|datetime|not null|
