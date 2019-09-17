@@ -1,4 +1,4 @@
-Welcome to the Anime wiki!
+Welcome to the Beaucoup wiki!
 
 Heroku Link: https://beaucoup.herokuapp.com/#/
 
